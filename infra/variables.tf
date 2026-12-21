@@ -15,3 +15,8 @@ variable "github_repo" {
   type        = string
   default     = "sameerdata/sledge-devops-takehome"
 }
+variable "offline_plan" {
+  description = "Plan without real AWS credentials, using placeholder values"
+  type        = bool
+  default     = false
+}

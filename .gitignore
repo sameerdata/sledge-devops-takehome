@@ -6,3 +6,4 @@ node_modules/
 *.tfvars
 infra/build/
 infra/build/
+tfplan
