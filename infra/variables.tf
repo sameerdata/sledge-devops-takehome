@@ -9,3 +9,9 @@ variable "project" {
   type        = string
   default     = "sledge-api"
 }
+
+variable "github_repo" {
+  description = "GitHub repo allowed to deploy, as owner/name"
+  type        = string
+  default     = "sameerdata/sledge-devops-takehome"
+}
