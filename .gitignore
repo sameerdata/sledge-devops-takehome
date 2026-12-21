@@ -4,3 +4,5 @@ node_modules/
 *.tfstate
 *.tfstate.*
 *.tfvars
+infra/build/
+infra/build/
